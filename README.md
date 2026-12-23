@@ -31,9 +31,9 @@ line-height: 1.5;
 header {
 background-color: var(--surface);
 border-bottom: 1px solid var(--border);
-padding: 0 32px;
+padding: 0 32px;.
 height: 64px;
-display: flex;
+display: flex;.
 align-items: center;
 justify-content: space-between;
 }
@@ -56,7 +56,7 @@ font-size: 0.9rem;
 nav a {
 text-decoration: none;
 color: var(--muted);
-transition: color 0.2s;
+transition: color 0.2s, 
 }
 
 nav a:hover, nav a.active {
@@ -77,7 +77,7 @@ width: 32px;
 height: 32px;
 border-radius: 50%;
 background-color: #e2e8f0;
-overflow: hidden;
+overflow: hidden,
 }
 
 /* Container Principal */
